@@ -23,8 +23,8 @@ Here is an example :
     <!--This will contain the confirmation when the email is successfully sent-->
 </div>
 <form class="ContactUsForm" role="form"
-      data-request="{{ __SELF__ }}::onMailSent"
-      data-request-update="'{{ __SELF__ }}::confirm': '.confirm-container'">
+      data-request="{{ contactForm }}::onMailSent"
+      data-request-update="'{{ contactForm }}::confirm': '.confirm-container'">
 
     <div class="form-groups">
         <div class="form-group">
